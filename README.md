@@ -2,8 +2,6 @@
   Paleta herdada do portfólio (felipegco.github.io → src/app/globals.css):
     ground  #0a0a0a   paper #141416   ink #ededed   muted #a1a1aa
     accent  #3b82f6   neon  #60a5fa   light #93c5fd
-  Tudo o que é imagem gerada (shields, stats, capsule) recebe essas cores por
-  querystring, em vez de tema pronto. Mudou o portfólio, mude aqui.
 -->
 
 <div align="center">
@@ -11,7 +9,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,60:1e3a8a,100:3b82f6&height=160&section=header&text=Felipe%20Giacomini%20Cocco&fontColor=ededed&fontSize=38&fontAlignY=32&desc=back-end%20%C2%B7%20automation%20%C2%B7%20applied%20AI&descSize=16&descAlignY=52&descColor=93c5fd" width="100%" />
 
 <a href="https://github.com/felipegco">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3600&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Back-end+developer+%E2%80%94+Java%2FSpring+Boot+and+Python;REST+APIs%2C+JWT%2C+JPA+and+relational+databases;Linux%2C+Docker+and+CI%2FCD+on+the+deploy+side;LLM+automations+with+n8n+%E2%80%94+in+production%2C+for+a+real+client;Open+to+junior+and+internship+roles" alt="Back-end developer — Java/Spring Boot and Python" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3600&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Back-end+developer+%E2%80%94+Java%2FSpring+Boot+and+Python;REST+APIs%2C+JWT%2C+JPA+and+relational+databases;Linux%2C+Docker+and+CI%2FCD+on+the+deploy+side;LLM+automations+with+n8n+%E2%80%94+in+production%2C+for+a+real+client;" alt="Back-end developer — Java/Spring Boot and Python" />
 </a>
 
 <br/>
